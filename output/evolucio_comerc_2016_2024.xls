@@ -1,0 +1,293 @@
+﻿any,codi_barri,nom_barri,nom_districte,zona,quotidia,oci,pes_oci
+2016,1,el Raval,Ciutat Vella,Nucli (Ciutat Vella),632,469,42.6
+2019,1,el Raval,Ciutat Vella,Nucli (Ciutat Vella),565,540,48.87
+2022,1,el Raval,Ciutat Vella,Nucli (Ciutat Vella),536,500,48.26
+2024,1,el Raval,Ciutat Vella,Nucli (Ciutat Vella),564,537,48.77
+2016,2,el Barri Gòtic,Ciutat Vella,Nucli (Ciutat Vella),194,458,70.25
+2019,2,el Barri Gòtic,Ciutat Vella,Nucli (Ciutat Vella),180,513,74.03
+2022,2,el Barri Gòtic,Ciutat Vella,Nucli (Ciutat Vella),161,440,73.21
+2024,2,el Barri Gòtic,Ciutat Vella,Nucli (Ciutat Vella),192,450,70.09
+2016,3,la Barceloneta,Ciutat Vella,Nucli (Ciutat Vella),126,193,60.5
+2019,3,la Barceloneta,Ciutat Vella,Nucli (Ciutat Vella),121,200,62.31
+2022,3,la Barceloneta,Ciutat Vella,Nucli (Ciutat Vella),115,177,60.62
+2024,3,la Barceloneta,Ciutat Vella,Nucli (Ciutat Vella),123,190,60.7
+2016,4,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Nucli (Ciutat Vella),294,333,53.11
+2019,4,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Nucli (Ciutat Vella),266,394,59.7
+2022,4,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Nucli (Ciutat Vella),259,387,59.91
+2024,4,"Sant Pere, Santa Caterina i la Ribera",Ciutat Vella,Nucli (Ciutat Vella),279,403,59.09
+2016,5,el Fort Pienc,Eixample,Entorn de Ciutat Vella,190,181,48.79
+2019,5,el Fort Pienc,Eixample,Entorn de Ciutat Vella,189,209,52.51
+2022,5,el Fort Pienc,Eixample,Entorn de Ciutat Vella,183,200,52.22
+2024,5,el Fort Pienc,Eixample,Entorn de Ciutat Vella,183,199,52.09
+2016,6,la Sagrada Família,Eixample,Resta de Barcelona,425,369,46.47
+2019,6,la Sagrada Família,Eixample,Resta de Barcelona,394,393,49.94
+2022,6,la Sagrada Família,Eixample,Resta de Barcelona,371,396,51.63
+2024,6,la Sagrada Família,Eixample,Resta de Barcelona,390,389,49.94
+2016,7,la Dreta de l'Eixample,Eixample,Entorn de Ciutat Vella,538,831,60.7
+2019,7,la Dreta de l'Eixample,Eixample,Entorn de Ciutat Vella,528,921,63.56
+2022,7,la Dreta de l'Eixample,Eixample,Entorn de Ciutat Vella,521,912,63.64
+2024,7,la Dreta de l'Eixample,Eixample,Entorn de Ciutat Vella,544,893,62.14
+2016,8,l'Antiga Esquerra de l'Eixample,Eixample,Resta de Barcelona,421,642,60.4
+2019,8,l'Antiga Esquerra de l'Eixample,Eixample,Resta de Barcelona,404,731,64.41
+2022,8,l'Antiga Esquerra de l'Eixample,Eixample,Resta de Barcelona,412,708,63.21
+2024,8,l'Antiga Esquerra de l'Eixample,Eixample,Resta de Barcelona,422,735,63.53
+2016,9,la Nova Esquerra de l'Eixample,Eixample,Resta de Barcelona,306,397,56.47
+2019,9,la Nova Esquerra de l'Eixample,Eixample,Resta de Barcelona,309,443,58.91
+2022,9,la Nova Esquerra de l'Eixample,Eixample,Resta de Barcelona,323,406,55.69
+2024,9,la Nova Esquerra de l'Eixample,Eixample,Resta de Barcelona,311,408,56.75
+2016,10,Sant Antoni,Eixample,Entorn de Ciutat Vella,357,371,50.96
+2019,10,Sant Antoni,Eixample,Entorn de Ciutat Vella,379,417,52.39
+2022,10,Sant Antoni,Eixample,Entorn de Ciutat Vella,373,405,52.06
+2024,10,Sant Antoni,Eixample,Entorn de Ciutat Vella,366,396,51.97
+2016,11,el Poble-sec,Sants-Montjuïc,Entorn de Ciutat Vella,183,274,59.96
+2019,11,el Poble-sec,Sants-Montjuïc,Entorn de Ciutat Vella,183,296,61.8
+2022,11,el Poble-sec,Sants-Montjuïc,Entorn de Ciutat Vella,170,279,62.14
+2024,11,el Poble-sec,Sants-Montjuïc,Entorn de Ciutat Vella,180,290,61.7
+2016,12,la Marina del Prat Vermell,Sants-Montjuïc,Resta de Barcelona,7,17,70.83
+2019,12,la Marina del Prat Vermell,Sants-Montjuïc,Resta de Barcelona,6,12,66.67
+2022,12,la Marina del Prat Vermell,Sants-Montjuïc,Resta de Barcelona,7,11,61.11
+2024,12,la Marina del Prat Vermell,Sants-Montjuïc,Resta de Barcelona,8,11,57.89
+2016,13,la Marina de Port,Sants-Montjuïc,Resta de Barcelona,140,103,42.39
+2019,13,la Marina de Port,Sants-Montjuïc,Resta de Barcelona,135,98,42.06
+2022,13,la Marina de Port,Sants-Montjuïc,Resta de Barcelona,138,105,43.21
+2024,13,la Marina de Port,Sants-Montjuïc,Resta de Barcelona,136,108,44.26
+2016,14,la Font de la Guatlla,Sants-Montjuïc,Resta de Barcelona,33,37,52.86
+2019,14,la Font de la Guatlla,Sants-Montjuïc,Resta de Barcelona,39,34,46.58
+2022,14,la Font de la Guatlla,Sants-Montjuïc,Resta de Barcelona,40,34,45.95
+2024,14,la Font de la Guatlla,Sants-Montjuïc,Resta de Barcelona,40,35,46.67
+2016,15,Hostafrancs,Sants-Montjuïc,Resta de Barcelona,178,153,46.22
+2019,15,Hostafrancs,Sants-Montjuïc,Resta de Barcelona,169,159,48.48
+2022,15,Hostafrancs,Sants-Montjuïc,Resta de Barcelona,161,152,48.56
+2024,15,Hostafrancs,Sants-Montjuïc,Resta de Barcelona,161,155,49.05
+2016,16,la Bordeta,Sants-Montjuïc,Resta de Barcelona,74,61,45.19
+2019,16,la Bordeta,Sants-Montjuïc,Resta de Barcelona,73,62,45.93
+2022,16,la Bordeta,Sants-Montjuïc,Resta de Barcelona,80,65,44.83
+2024,16,la Bordeta,Sants-Montjuïc,Resta de Barcelona,76,63,45.32
+2016,17,Sants - Badal,Sants-Montjuïc,Resta de Barcelona,100,99,49.75
+2019,17,Sants - Badal,Sants-Montjuïc,Resta de Barcelona,111,109,49.55
+2022,17,Sants - Badal,Sants-Montjuïc,Resta de Barcelona,109,105,49.07
+2024,17,Sants - Badal,Sants-Montjuïc,Resta de Barcelona,121,99,45.0
+2016,18,Sants,Sants-Montjuïc,Resta de Barcelona,285,263,47.99
+2019,18,Sants,Sants-Montjuïc,Resta de Barcelona,289,273,48.58
+2022,18,Sants,Sants-Montjuïc,Resta de Barcelona,294,266,47.5
+2024,18,Sants,Sants-Montjuïc,Resta de Barcelona,298,278,48.26
+2016,19,les Corts,Les Corts,Resta de Barcelona,302,354,53.96
+2019,19,les Corts,Les Corts,Resta de Barcelona,291,345,54.25
+2022,19,les Corts,Les Corts,Resta de Barcelona,306,340,52.63
+2024,19,les Corts,Les Corts,Resta de Barcelona,306,346,53.07
+2016,20,la Maternitat i Sant Ramon,Les Corts,Resta de Barcelona,96,113,54.07
+2019,20,la Maternitat i Sant Ramon,Les Corts,Resta de Barcelona,94,130,58.04
+2022,20,la Maternitat i Sant Ramon,Les Corts,Resta de Barcelona,100,117,53.92
+2024,20,la Maternitat i Sant Ramon,Les Corts,Resta de Barcelona,104,117,52.94
+2016,21,Pedralbes,Les Corts,Resta de Barcelona,28,44,61.11
+2019,21,Pedralbes,Les Corts,Resta de Barcelona,31,38,55.07
+2022,21,Pedralbes,Les Corts,Resta de Barcelona,34,45,56.96
+2024,21,Pedralbes,Les Corts,Resta de Barcelona,35,48,57.83
+2016,22,"Vallvidrera, el Tibidabo i les Planes",Sarrià-Sant Gervasi,Resta de Barcelona,11,7,38.89
+2019,22,"Vallvidrera, el Tibidabo i les Planes",Sarrià-Sant Gervasi,Resta de Barcelona,13,11,45.83
+2022,22,"Vallvidrera, el Tibidabo i les Planes",Sarrià-Sant Gervasi,Resta de Barcelona,8,11,57.89
+2024,22,"Vallvidrera, el Tibidabo i les Planes",Sarrià-Sant Gervasi,Resta de Barcelona,8,10,55.56
+2016,23,Sarrià,Sarrià-Sant Gervasi,Resta de Barcelona,158,87,35.51
+2019,23,Sarrià,Sarrià-Sant Gervasi,Resta de Barcelona,152,94,38.21
+2022,23,Sarrià,Sarrià-Sant Gervasi,Resta de Barcelona,162,88,35.2
+2024,23,Sarrià,Sarrià-Sant Gervasi,Resta de Barcelona,158,88,35.77
+2016,24,les Tres Torres,Sarrià-Sant Gervasi,Resta de Barcelona,67,53,44.17
+2019,24,les Tres Torres,Sarrià-Sant Gervasi,Resta de Barcelona,78,53,40.46
+2022,24,les Tres Torres,Sarrià-Sant Gervasi,Resta de Barcelona,77,53,40.77
+2024,24,les Tres Torres,Sarrià-Sant Gervasi,Resta de Barcelona,75,49,39.52
+2016,25,Sant Gervasi - la Bonanova,Sarrià-Sant Gervasi,Resta de Barcelona,143,130,47.62
+2019,25,Sant Gervasi - la Bonanova,Sarrià-Sant Gervasi,Resta de Barcelona,138,144,51.06
+2022,25,Sant Gervasi - la Bonanova,Sarrià-Sant Gervasi,Resta de Barcelona,132,144,52.17
+2024,25,Sant Gervasi - la Bonanova,Sarrià-Sant Gervasi,Resta de Barcelona,142,144,50.35
+2016,26,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Resta de Barcelona,379,397,51.16
+2019,26,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Resta de Barcelona,386,457,54.21
+2022,26,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Resta de Barcelona,384,425,52.53
+2024,26,Sant Gervasi - Galvany,Sarrià-Sant Gervasi,Resta de Barcelona,396,404,50.5
+2016,27,el Putxet i el Farró,Sarrià-Sant Gervasi,Resta de Barcelona,132,128,49.23
+2019,27,el Putxet i el Farró,Sarrià-Sant Gervasi,Resta de Barcelona,140,120,46.15
+2022,27,el Putxet i el Farró,Sarrià-Sant Gervasi,Resta de Barcelona,146,126,46.32
+2024,27,el Putxet i el Farró,Sarrià-Sant Gervasi,Resta de Barcelona,144,127,46.86
+2016,28,Vallcarca i els Penitents,Gràcia,Resta de Barcelona,55,37,40.22
+2019,28,Vallcarca i els Penitents,Gràcia,Resta de Barcelona,62,40,39.22
+2022,28,Vallcarca i els Penitents,Gràcia,Resta de Barcelona,58,42,42.0
+2024,28,Vallcarca i els Penitents,Gràcia,Resta de Barcelona,58,37,38.95
+2016,29,el Coll,Gràcia,Resta de Barcelona,24,11,31.43
+2019,29,el Coll,Gràcia,Resta de Barcelona,22,7,24.14
+2022,29,el Coll,Gràcia,Resta de Barcelona,29,7,19.44
+2024,29,el Coll,Gràcia,Resta de Barcelona,23,7,23.33
+2016,30,la Salut,Gràcia,Resta de Barcelona,88,47,34.81
+2019,30,la Salut,Gràcia,Resta de Barcelona,85,49,36.57
+2022,30,la Salut,Gràcia,Resta de Barcelona,82,43,34.4
+2024,30,la Salut,Gràcia,Resta de Barcelona,91,47,34.06
+2016,31,la Vila de Gràcia,Gràcia,Resta de Barcelona,600,462,43.5
+2019,31,la Vila de Gràcia,Gràcia,Resta de Barcelona,517,505,49.41
+2022,31,la Vila de Gràcia,Gràcia,Resta de Barcelona,531,501,48.55
+2024,31,la Vila de Gràcia,Gràcia,Resta de Barcelona,537,504,48.41
+2016,32,el Camp d'en Grassot i Gràcia Nova,Gràcia,Resta de Barcelona,252,136,35.05
+2019,32,el Camp d'en Grassot i Gràcia Nova,Gràcia,Resta de Barcelona,310,136,30.49
+2022,32,el Camp d'en Grassot i Gràcia Nova,Gràcia,Resta de Barcelona,308,134,30.32
+2024,32,el Camp d'en Grassot i Gràcia Nova,Gràcia,Resta de Barcelona,307,131,29.91
+2016,33,el Baix Guinardó,Horta-Guinardó,Resta de Barcelona,106,94,47.0
+2019,33,el Baix Guinardó,Horta-Guinardó,Resta de Barcelona,98,108,52.43
+2022,33,el Baix Guinardó,Horta-Guinardó,Resta de Barcelona,96,97,50.26
+2024,33,el Baix Guinardó,Horta-Guinardó,Resta de Barcelona,106,100,48.54
+2016,34,Can Baró,Horta-Guinardó,Resta de Barcelona,37,16,30.19
+2019,34,Can Baró,Horta-Guinardó,Resta de Barcelona,35,19,35.19
+2022,34,Can Baró,Horta-Guinardó,Resta de Barcelona,29,19,39.58
+2024,34,Can Baró,Horta-Guinardó,Resta de Barcelona,29,17,36.96
+2016,35,el Guinardó,Horta-Guinardó,Resta de Barcelona,180,119,39.8
+2019,35,el Guinardó,Horta-Guinardó,Resta de Barcelona,180,120,40.0
+2022,35,el Guinardó,Horta-Guinardó,Resta de Barcelona,183,119,39.4
+2024,35,el Guinardó,Horta-Guinardó,Resta de Barcelona,174,118,40.41
+2016,36,la Font d'en Fargues,Horta-Guinardó,Resta de Barcelona,10,15,60.0
+2019,36,la Font d'en Fargues,Horta-Guinardó,Resta de Barcelona,12,14,53.85
+2022,36,la Font d'en Fargues,Horta-Guinardó,Resta de Barcelona,14,11,44.0
+2024,36,la Font d'en Fargues,Horta-Guinardó,Resta de Barcelona,16,13,44.83
+2016,37,el Carmel,Horta-Guinardó,Resta de Barcelona,214,88,29.14
+2019,37,el Carmel,Horta-Guinardó,Resta de Barcelona,187,74,28.35
+2022,37,el Carmel,Horta-Guinardó,Resta de Barcelona,188,76,28.79
+2024,37,el Carmel,Horta-Guinardó,Resta de Barcelona,197,80,28.88
+2016,38,la Teixonera,Horta-Guinardó,Resta de Barcelona,76,30,28.3
+2019,38,la Teixonera,Horta-Guinardó,Resta de Barcelona,64,27,29.67
+2022,38,la Teixonera,Horta-Guinardó,Resta de Barcelona,60,24,28.57
+2024,38,la Teixonera,Horta-Guinardó,Resta de Barcelona,61,24,28.24
+2016,39,Sant Genís dels Agudells,Horta-Guinardó,Resta de Barcelona,16,16,50.0
+2019,39,Sant Genís dels Agudells,Horta-Guinardó,Resta de Barcelona,18,15,45.45
+2022,39,Sant Genís dels Agudells,Horta-Guinardó,Resta de Barcelona,16,14,46.67
+2024,39,Sant Genís dels Agudells,Horta-Guinardó,Resta de Barcelona,16,14,46.67
+2016,40,Montbau,Horta-Guinardó,Resta de Barcelona,22,14,38.89
+2019,40,Montbau,Horta-Guinardó,Resta de Barcelona,17,16,48.48
+2022,40,Montbau,Horta-Guinardó,Resta de Barcelona,21,15,41.67
+2024,40,Montbau,Horta-Guinardó,Resta de Barcelona,21,15,41.67
+2016,41,la Vall d'Hebron,Horta-Guinardó,Resta de Barcelona,14,13,48.15
+2019,41,la Vall d'Hebron,Horta-Guinardó,Resta de Barcelona,11,13,54.17
+2022,41,la Vall d'Hebron,Horta-Guinardó,Resta de Barcelona,11,12,52.17
+2024,41,la Vall d'Hebron,Horta-Guinardó,Resta de Barcelona,11,13,54.17
+2016,42,la Clota,Horta-Guinardó,Resta de Barcelona,1,2,66.67
+2019,42,la Clota,Horta-Guinardó,Resta de Barcelona,1,1,50.0
+2022,42,la Clota,Horta-Guinardó,Resta de Barcelona,0,1,100.0
+2024,42,la Clota,Horta-Guinardó,Resta de Barcelona,0,1,100.0
+2016,43,Horta,Horta-Guinardó,Resta de Barcelona,213,113,34.66
+2019,43,Horta,Horta-Guinardó,Resta de Barcelona,198,108,35.29
+2022,43,Horta,Horta-Guinardó,Resta de Barcelona,187,107,36.39
+2024,43,Horta,Horta-Guinardó,Resta de Barcelona,190,104,35.37
+2016,44,Vilapicina i la Torre Llobeta,Nou Barris,Resta de Barcelona,121,123,50.41
+2019,44,Vilapicina i la Torre Llobeta,Nou Barris,Resta de Barcelona,128,118,47.97
+2022,44,Vilapicina i la Torre Llobeta,Nou Barris,Resta de Barcelona,136,115,45.82
+2024,44,Vilapicina i la Torre Llobeta,Nou Barris,Resta de Barcelona,126,128,50.39
+2016,45,Porta,Nou Barris,Resta de Barcelona,111,105,48.61
+2019,45,Porta,Nou Barris,Resta de Barcelona,125,105,45.65
+2022,45,Porta,Nou Barris,Resta de Barcelona,133,104,43.88
+2024,45,Porta,Nou Barris,Resta de Barcelona,123,108,46.75
+2016,46,el Turó de la Peira,Nou Barris,Resta de Barcelona,143,49,25.52
+2019,46,el Turó de la Peira,Nou Barris,Resta de Barcelona,146,52,26.26
+2022,46,el Turó de la Peira,Nou Barris,Resta de Barcelona,136,52,27.66
+2024,46,el Turó de la Peira,Nou Barris,Resta de Barcelona,128,57,30.81
+2016,47,Can Peguera,Nou Barris,Resta de Barcelona,3,2,40.0
+2019,47,Can Peguera,Nou Barris,Resta de Barcelona,3,2,40.0
+2022,47,Can Peguera,Nou Barris,Resta de Barcelona,3,1,25.0
+2024,47,Can Peguera,Nou Barris,Resta de Barcelona,3,1,25.0
+2016,48,la Guineueta,Nou Barris,Resta de Barcelona,77,44,36.36
+2019,48,la Guineueta,Nou Barris,Resta de Barcelona,73,44,37.61
+2022,48,la Guineueta,Nou Barris,Resta de Barcelona,72,51,41.46
+2024,48,la Guineueta,Nou Barris,Resta de Barcelona,73,53,42.06
+2016,49,Canyelles,Nou Barris,Resta de Barcelona,47,17,26.56
+2019,49,Canyelles,Nou Barris,Resta de Barcelona,43,18,29.51
+2022,49,Canyelles,Nou Barris,Resta de Barcelona,43,19,30.65
+2024,49,Canyelles,Nou Barris,Resta de Barcelona,43,19,30.65
+2016,50,les Roquetes,Nou Barris,Resta de Barcelona,126,46,26.74
+2019,50,les Roquetes,Nou Barris,Resta de Barcelona,115,43,27.22
+2022,50,les Roquetes,Nou Barris,Resta de Barcelona,116,45,27.95
+2024,50,les Roquetes,Nou Barris,Resta de Barcelona,109,45,29.22
+2016,51,Verdun,Nou Barris,Resta de Barcelona,74,51,40.8
+2019,51,Verdun,Nou Barris,Resta de Barcelona,78,50,39.06
+2022,51,Verdun,Nou Barris,Resta de Barcelona,81,48,37.21
+2024,51,Verdun,Nou Barris,Resta de Barcelona,76,52,40.62
+2016,52,la Prosperitat,Nou Barris,Resta de Barcelona,137,131,48.88
+2019,52,la Prosperitat,Nou Barris,Resta de Barcelona,139,131,48.52
+2022,52,la Prosperitat,Nou Barris,Resta de Barcelona,138,119,46.3
+2024,52,la Prosperitat,Nou Barris,Resta de Barcelona,134,124,48.06
+2016,53,la Trinitat Nova,Nou Barris,Resta de Barcelona,34,11,24.44
+2019,53,la Trinitat Nova,Nou Barris,Resta de Barcelona,32,11,25.58
+2022,53,la Trinitat Nova,Nou Barris,Resta de Barcelona,34,13,27.66
+2024,53,la Trinitat Nova,Nou Barris,Resta de Barcelona,34,13,27.66
+2016,54,Torre Baró,Nou Barris,Resta de Barcelona,2,6,75.0
+2019,54,Torre Baró,Nou Barris,Resta de Barcelona,4,4,50.0
+2022,54,Torre Baró,Nou Barris,Resta de Barcelona,4,3,42.86
+2024,54,Torre Baró,Nou Barris,Resta de Barcelona,4,3,42.86
+2016,55,Ciutat Meridiana,Nou Barris,Resta de Barcelona,56,20,26.32
+2019,55,Ciutat Meridiana,Nou Barris,Resta de Barcelona,37,18,32.73
+2022,55,Ciutat Meridiana,Nou Barris,Resta de Barcelona,44,17,27.87
+2024,55,Ciutat Meridiana,Nou Barris,Resta de Barcelona,44,19,30.16
+2016,56,Vallbona,Nou Barris,Resta de Barcelona,4,2,33.33
+2019,56,Vallbona,Nou Barris,Resta de Barcelona,6,2,25.0
+2022,56,Vallbona,Nou Barris,Resta de Barcelona,5,3,37.5
+2024,56,Vallbona,Nou Barris,Resta de Barcelona,5,2,28.57
+2016,57,la Trinitat Vella,Sant Andreu,Resta de Barcelona,43,28,39.44
+2019,57,la Trinitat Vella,Sant Andreu,Resta de Barcelona,38,31,44.93
+2022,57,la Trinitat Vella,Sant Andreu,Resta de Barcelona,47,27,36.49
+2024,57,la Trinitat Vella,Sant Andreu,Resta de Barcelona,44,28,38.89
+2016,58,Baró de Viver,Sant Andreu,Resta de Barcelona,11,6,35.29
+2019,58,Baró de Viver,Sant Andreu,Resta de Barcelona,7,6,46.15
+2022,58,Baró de Viver,Sant Andreu,Resta de Barcelona,7,9,56.25
+2024,58,Baró de Viver,Sant Andreu,Resta de Barcelona,7,8,53.33
+2016,59,el Bon Pastor,Sant Andreu,Resta de Barcelona,84,91,52.0
+2019,59,el Bon Pastor,Sant Andreu,Resta de Barcelona,92,102,52.58
+2022,59,el Bon Pastor,Sant Andreu,Resta de Barcelona,92,102,52.58
+2024,59,el Bon Pastor,Sant Andreu,Resta de Barcelona,95,102,51.78
+2016,60,Sant Andreu,Sant Andreu,Resta de Barcelona,306,233,43.23
+2019,60,Sant Andreu,Sant Andreu,Resta de Barcelona,292,243,45.42
+2022,60,Sant Andreu,Sant Andreu,Resta de Barcelona,314,232,42.49
+2024,60,Sant Andreu,Sant Andreu,Resta de Barcelona,316,228,41.91
+2016,61,la Sagrera,Sant Andreu,Resta de Barcelona,161,100,38.31
+2019,61,la Sagrera,Sant Andreu,Resta de Barcelona,157,108,40.75
+2022,61,la Sagrera,Sant Andreu,Resta de Barcelona,157,106,40.3
+2024,61,la Sagrera,Sant Andreu,Resta de Barcelona,155,100,39.22
+2016,62,el Congrés i els Indians,Sant Andreu,Resta de Barcelona,72,75,51.02
+2019,62,el Congrés i els Indians,Sant Andreu,Resta de Barcelona,65,85,56.67
+2022,62,el Congrés i els Indians,Sant Andreu,Resta de Barcelona,62,83,57.24
+2024,62,el Congrés i els Indians,Sant Andreu,Resta de Barcelona,72,82,53.25
+2016,63,Navas,Sant Andreu,Resta de Barcelona,89,86,49.14
+2019,63,Navas,Sant Andreu,Resta de Barcelona,92,96,51.06
+2022,63,Navas,Sant Andreu,Resta de Barcelona,97,92,48.68
+2024,63,Navas,Sant Andreu,Resta de Barcelona,89,95,51.63
+2016,64,el Camp de l'Arpa del Clot,Sant Martí,Resta de Barcelona,227,187,45.17
+2019,64,el Camp de l'Arpa del Clot,Sant Martí,Resta de Barcelona,216,204,48.57
+2022,64,el Camp de l'Arpa del Clot,Sant Martí,Resta de Barcelona,218,190,46.57
+2024,64,el Camp de l'Arpa del Clot,Sant Martí,Resta de Barcelona,231,198,46.15
+2016,65,el Clot,Sant Martí,Resta de Barcelona,177,130,42.35
+2019,65,el Clot,Sant Martí,Resta de Barcelona,172,135,43.97
+2022,65,el Clot,Sant Martí,Resta de Barcelona,172,138,44.52
+2024,65,el Clot,Sant Martí,Resta de Barcelona,174,134,43.51
+2016,66,el Parc i la Llacuna del Poblenou,Sant Martí,Entorn de Ciutat Vella,53,151,74.02
+2019,66,el Parc i la Llacuna del Poblenou,Sant Martí,Entorn de Ciutat Vella,77,169,68.7
+2022,66,el Parc i la Llacuna del Poblenou,Sant Martí,Entorn de Ciutat Vella,84,172,67.19
+2024,66,el Parc i la Llacuna del Poblenou,Sant Martí,Entorn de Ciutat Vella,94,185,66.31
+2016,67,la Vila Olímpica del Poblenou,Sant Martí,Entorn de Ciutat Vella,31,119,79.33
+2019,67,la Vila Olímpica del Poblenou,Sant Martí,Entorn de Ciutat Vella,36,111,75.51
+2022,67,la Vila Olímpica del Poblenou,Sant Martí,Entorn de Ciutat Vella,38,92,70.77
+2024,67,la Vila Olímpica del Poblenou,Sant Martí,Entorn de Ciutat Vella,38,79,67.52
+2016,68,el Poblenou,Sant Martí,Resta de Barcelona,222,264,54.32
+2019,68,el Poblenou,Sant Martí,Resta de Barcelona,217,301,58.11
+2022,68,el Poblenou,Sant Martí,Resta de Barcelona,233,270,53.68
+2024,68,el Poblenou,Sant Martí,Resta de Barcelona,248,293,54.16
+2016,69,Diagonal Mar i el Front Marítim del Poblenou,Sant Martí,Resta de Barcelona,62,117,65.36
+2019,69,Diagonal Mar i el Front Marítim del Poblenou,Sant Martí,Resta de Barcelona,58,127,68.65
+2022,69,Diagonal Mar i el Front Marítim del Poblenou,Sant Martí,Resta de Barcelona,54,123,69.49
+2024,69,Diagonal Mar i el Front Marítim del Poblenou,Sant Martí,Resta de Barcelona,58,121,67.6
+2016,70,el Besòs i el Maresme,Sant Martí,Resta de Barcelona,158,76,32.48
+2019,70,el Besòs i el Maresme,Sant Martí,Resta de Barcelona,130,86,39.81
+2022,70,el Besòs i el Maresme,Sant Martí,Resta de Barcelona,134,82,37.96
+2024,70,el Besòs i el Maresme,Sant Martí,Resta de Barcelona,127,87,40.65
+2016,71,Provençals del Poblenou,Sant Martí,Resta de Barcelona,61,86,58.5
+2019,71,Provençals del Poblenou,Sant Martí,Resta de Barcelona,58,90,60.81
+2022,71,Provençals del Poblenou,Sant Martí,Resta de Barcelona,63,90,58.82
+2024,71,Provençals del Poblenou,Sant Martí,Resta de Barcelona,64,93,59.24
+2016,72,Sant Martí de Provençals,Sant Martí,Resta de Barcelona,143,98,40.66
+2019,72,Sant Martí de Provençals,Sant Martí,Resta de Barcelona,144,101,41.22
+2022,72,Sant Martí de Provençals,Sant Martí,Resta de Barcelona,145,100,40.82
+2024,72,Sant Martí de Provençals,Sant Martí,Resta de Barcelona,142,98,40.83
+2016,73,la Verneda i la Pau,Sant Martí,Resta de Barcelona,175,108,38.16
+2019,73,la Verneda i la Pau,Sant Martí,Resta de Barcelona,182,116,38.93
+2022,73,la Verneda i la Pau,Sant Martí,Resta de Barcelona,176,105,37.37
+2024,73,la Verneda i la Pau,Sant Martí,Resta de Barcelona,175,112,39.02
