@@ -21,11 +21,11 @@ Projecte d'anàlisi i visualització de dades sobre la relació entre la pressi�
 .
 ├── analisi_dades.ipynb      # Notebook de neteja, anàlisi i exportació en Python
 ├── output/                  # Dades processades utilitzades a Flourish
-│   ├── barris_dades_finals.csv
+│   ├── barris_dades_finals.xls
 │   ├── barris_dades_finals.geojson
-│   ├── evolucio_comerc_2016_2024.csv
-│   ├── evolucio_zones_2016_2024.csv
-│   └── evolucio_activitats_2016_2024.csv
+│   ├── evolucio_comerc_2016_2024.xls
+│   ├── evolucio_zones_2016_2024.xls
+│   └── evolucio_activitats_2016_2024.xls
 ├── requirements.txt         # Dependències de Python
 ├── LICENSE                  # Llicència de codi obert
 └── README.md
